@@ -39,7 +39,8 @@ jobs:
           "$SDKMANAGER" --install "platforms;android-36" "build-tools;36.0.0"
 
       - name: Extract game project
-        Run unzip -q IdleKingdom-3D-Update.zip
+        - name: Unzip project
+  run: unzip -q IdleKingdom-3D-Update-met-realistische-draak.zip -d .
 
       - name: Build APK
         run: gradle -p IdleKingdomAndroid --no-daemon :app:assembleDebug
