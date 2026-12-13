@@ -40,7 +40,7 @@ jobs:
 
       - name: Extract game project
         - name: Unzip project
-  run: unzip -q IdleKingdom-3D-Update-met-realistische-draak.zip -d .
+          run: unzip -q IdleKingdom-3D-Update-met-realistische-draak.zip -d .
 
       - name: Build APK
         run: gradle -p IdleKingdomAndroid --no-daemon :app:assembleDebug
